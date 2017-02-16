@@ -8,7 +8,8 @@ Kaitlyn Kinerk
 
 # Coffee Finder Web Application
 
-[Heroku Deployment Link](https://shrouded-shore-30021.herokuapp.com/users)
+[Heroku Deployment Link - Users](https://shrouded-shore-30021.herokuapp.com/users)  
+[Heroku Deployment Link - Shops](https://shrouded-shore-30021.herokuapp.com/shops)
 
 # Available Service Endpoints
 
@@ -24,6 +25,25 @@ Test data object: [update_user.json](https://github.com/ReedRGale/tcss360_coffee
 
 Delete: [Delete Test Script](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/delete_user.sh)  
 Test data object: [delete_user.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/delete_user.json)
+
+**Coffee Shop Service**
+
+Create: [Create Test Script - Shop 1](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/create_shop1.sh)  
+Test data object: [1.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/test_shops/1.json)    
+[Create Test Script - Shop 2](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/create_shop2.sh)  
+Test data object: [2.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/test_shops/2.json)    
+[Create Test Script - Shop 3](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/create_shop3.sh)  
+Test data object: [3.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/test_shops/3.json)    
+[Create Test Script - Shop 4](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/create_shop4.sh)
+Test data object: [4.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/test_shops/4.json)    
+[Create Test Script - Shop 5](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/create_shop5.sh) 
+Test data object: [5.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/test_shops/5.json) 
+
+Read: [Read Test Script]()  
+
+  
+
+
 
 
 # Pivotal Tracker
