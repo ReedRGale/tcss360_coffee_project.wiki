@@ -15,31 +15,38 @@ Kaitlyn Kinerk
 
 **User Service**
 
-Create: [Create Test Script](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/create_user.sh)  
+**Create:** [Create Test Script](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/create_user.sh)  
 Test data object: [test_user.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/test_user.json)
 
-Read: [Read Test Script](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/get_users.sh)
+**Read:** [Read Test Script](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/get_users.sh)
 
-Update: [Update Test Script](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/update_user.sh)  
+**Update:** [Update Test Script](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/update_user.sh)  
 Test data object: [update_user.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/update_user.json)
 
-Delete: [Delete Test Script](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/delete_user.sh)  
+**Delete:** [Delete Test Script](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/delete_user.sh)  
 Test data object: [delete_user.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/delete_user.json)
 
 **Coffee Shop Service**
 
-Create: [Create Test Script - Shop 1](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/create_shop1.sh)  
+**Create:** [Create Test Script - Shop 1](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/create_shop1.sh)  
 Test data object: [1.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/test_shops/1.json)    
 [Create Test Script - Shop 2](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/create_shop2.sh)  
 Test data object: [2.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/test_shops/2.json)    
 [Create Test Script - Shop 3](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/create_shop3.sh)  
 Test data object: [3.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/test_shops/3.json)    
-[Create Test Script - Shop 4](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/create_shop4.sh)
-Test data object: [4.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/test_shops/4.json)    
-[Create Test Script - Shop 5](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/create_shop5.sh) 
-Test data object: [5.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/test_shops/5.json) 
+[Create Test Script - Shop 4](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/create_shop4.sh)  
+Test data object: [4.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/test_shops/4.json)      
+[Create Test Script - Shop 5](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/create_shop5.sh)   
+Test data object: [5.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/test_shops/5.json)   
 
-Read: [Read Test Script]()  
+**Read:** [Read Test Script](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/get_shops.sh)  
+
+**Update:** [Update Test Script](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/update_shop.sh)  
+Test data object: [new_5.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/test_shops/new_5.json)  
+
+**Delete:* [Delete Test Script](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/delete_shop.sh)    
+Test data object: [delete_this.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/test_shops/delete_this.json)   
+
 
   
 
