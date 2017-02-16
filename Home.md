@@ -10,7 +10,7 @@ Kaitlyn Kinerk
 
 # Available Service Endpoints
 
-* User Service *
+**User Service**
 
 Create: [Create Test Script](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/create_user.sh)  
 Test data object: [test_user.json](https://github.com/ReedRGale/tcss360_coffee_project/blob/master/src/scripts/test_user.json)
