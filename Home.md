@@ -1,3 +1,5 @@
+#Team 5 Coffee Finder Wiki
+
 # Group Members
 Thomas Xu  
 Garrett Wyler  
