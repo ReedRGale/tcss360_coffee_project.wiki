@@ -31,3 +31,5 @@ Test data object: [delete_user.json](https://github.com/ReedRGale/tcss360_coffee
 [Pivotal Tracker Project](https://www.pivotaltracker.com/n/projects/1970659)
 
 # Showcase Feature Description
+
+We will attempt to use geolocation to determine where a user is located and to tell the user how far away they are from or give the user directions to a given coffee shop. 
