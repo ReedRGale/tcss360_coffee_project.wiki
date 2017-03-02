@@ -8,8 +8,9 @@ Kaitlyn Kinerk
 
 # Coffee Finder Web Application
 
-[Heroku Deployment Link - Users](https://shrouded-shore-30021.herokuapp.com/users)  
-[Heroku Deployment Link - Shops](https://shrouded-shore-30021.herokuapp.com/shops)
+[Heroku Deployment Link - Users](https://shrouded-shore-30021.herokuapp.com/home/users)  
+[Heroku Deployment Link - Shops](https://shrouded-shore-30021.herokuapp.com/home/shops)
+[Heroku Deployment Link - Reviews](http://shrouded-shore-30021.herokuapp.com/home/reviews)
 
 # Available Service Endpoints
 
@@ -54,7 +55,9 @@ Test data object: [delete_this.json](https://github.com/ReedRGale/tcss360_coffee
 
   
 
-
+# Meetings
+2/11/17: 1 hour
+2/25/17: 45 minutes
 
 
 # Pivotal Tracker
