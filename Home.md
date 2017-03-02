@@ -9,7 +9,7 @@ Kaitlyn Kinerk
 # Coffee Finder Web Application
 
 [Heroku Deployment Link - Users](https://shrouded-shore-30021.herokuapp.com/home/users)  
-[Heroku Deployment Link - Shops](https://shrouded-shore-30021.herokuapp.com/home/shops)
+[Heroku Deployment Link - Shops](https://shrouded-shore-30021.herokuapp.com/home/shops)  
 [Heroku Deployment Link - Reviews](http://shrouded-shore-30021.herokuapp.com/home/reviews)
 
 # Available Service Endpoints
