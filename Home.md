@@ -10,7 +10,7 @@ Kaitlyn Kinerk
 
 [Heroku Deployment Link - Users](https://shrouded-shore-30021.herokuapp.com/home/users)  
 [Heroku Deployment Link - Shops](https://shrouded-shore-30021.herokuapp.com/home/shops)  
-[Heroku Deployment Link - Reviews](http://shrouded-shore-30021.herokuapp.com/home/reviews)
+[Heroku Deployment Link - Reviews](http://shrouded-shore-30021.herokuapp.com/home/reviews)  
 [Heroku Shared API Link](https://shrouded-shore-30021.herokuapp.com/home/allshops/0)
 
 # Available Service Endpoints
