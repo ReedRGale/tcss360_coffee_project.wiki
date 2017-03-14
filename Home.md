@@ -59,6 +59,7 @@ Test data object: [delete_this.json](https://github.com/ReedRGale/tcss360_coffee
 # Meetings
 2/11/17: 1 hour  
 2/25/17: 45 minutes
+3/12/17: 30 minutes
 
 
 # Pivotal Tracker
