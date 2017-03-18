@@ -1,4 +1,4 @@
-#Team 5 Coffee Finder Wiki
+# Team 5 Coffee Finder Wiki
 
 # Group Members
 Thomas Xu  
@@ -69,3 +69,7 @@ Test data object: [delete_this.json](https://github.com/ReedRGale/tcss360_coffee
 # Showcase Feature Description
 
 We will attempt to use geolocation to determine where a user is located and to tell the user how far away they are from or give the user directions to a given coffee shop. 
+
+# Other features  
+
+We added an algorithm to implement rating decay. When a user writes a review and adds coffee, food, and expense rankings, the weight of those rankings will decay each month. After approximately two years, the user's rankings will not affect the overall rankings of the shop. 
